@@ -1,6 +1,4 @@
-![Python с Атомом. Примеры. Алло, мир!](../assets/examples.jpg)
-
-[На главную](../README.md) · [К проекту](../project/README.md)
+[На главную](../README.md) · [Тренажёр](../practice/README.md) · [К проекту](../project/README.md)
 
 # Семь программ, которые можно сломать
 

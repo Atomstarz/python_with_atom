@@ -44,12 +44,17 @@ result = show_age(2000, 2026)
 print(result)
 ```
 
+<details>
+<summary><b>Проверить, куда делось число</b></summary>
+
 ```text
 26
 None
 ```
 
 Первая строка появилась благодаря `print` внутри функции. Потом функция дошла до конца без `return` и вернула `None`. Его и напечатал второй `print`. Если теперь попробовать `result + 1`, получим `TypeError`.
+
+</details>
 
 Запусти [обе версии в одном файле](./examples/age.py) и поменяй год рождения. Можно назвать функцию хоть `asd`, но попробуй через неделю вспомнить, что делает `asd(2000, 2026)` :)
 
@@ -99,4 +104,4 @@ for temp in [12, 15, 25]:
 
 ---
 
-**[04. Собираем программу для прогулки →](project/README.md)** · [Моя первая версия age](assets/archive/01-print.png) · [Документация Python](https://docs.python.org/3/tutorial/controlflow.html#defining-functions)
+**[04. Собираем программу для прогулки →](project/README.md)** · [Аргументы и функции](guide/tricks.md) · [Справочник](builtins/README.md) · [Задачи](practice/README.md)
